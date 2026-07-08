@@ -1,0 +1,164 @@
+/* ===================================
+   WHAT WE OFFER
+=================================== */
+
+.offer{
+
+    padding:120px 0;
+
+}
+
+.offer__grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:28px;
+
+}
+.offer-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    min-height:230px;
+
+    padding:36px;
+
+    border-radius:24px;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    background:
+
+        linear-gradient(
+        180deg,
+        rgba(10,16,25,.95),
+        rgba(5,8,14,.95)
+        );
+		background:
+linear-gradient(
+180deg,
+rgba(10,16,25,.95),
+rgba(5,8,14,.95)
+),
+url("../images/grid.png");
+
+background-size:cover;
+
+}
+.offer-card--large{
+
+    min-height:420px;
+
+}
+.offer-card__content{
+
+    max-width:360px;
+
+    position:relative;
+
+    z-index:3;
+
+}
+
+.offer-card h3{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    line-height:1.1;
+
+    margin-bottom:18px;
+
+    text-transform:uppercase;
+
+}
+
+.offer-card p{
+
+    color:#b6c2d1;
+
+    line-height:1.7;
+
+    font-size:18px;
+
+}
+.offer-card__image{
+
+    position:absolute;
+
+    right:20px;
+
+    bottom:0;
+
+    max-width:280px;
+
+    pointer-events:none;
+
+}
+
+.offer-card__image--ai{
+
+    max-width:430px;
+
+    right:-10px;
+
+}
+.offer-contact{
+
+    min-height:150px;
+
+    border-radius:24px;
+
+    border:1px solid #13b7ff;
+
+    background:#050a11;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:35px;
+
+    position:relative;
+
+}
+.offer-contact__btn{
+
+    width:260px;
+
+    height:70px;
+
+    border-radius:16px;
+
+    background:#12b7ff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    color:#fff;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.offer-contact__btn:hover{
+
+    transform:translateY(-3px);
+
+}

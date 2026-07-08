@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Manrope",sans-serif;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+}
+
+/* Container */
+
+.container{
+
+    width:min(1320px,92%);
+
+    margin:auto;
+
+}
+
+/* Section */
+
+.section{
+
+    padding:120px 0;
+
+}
+
+/* Title */
+
+.section-title{
+
+    font-size:52px;
+
+    font-weight:800;
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+/* Button */
+
+.button{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:60px;
+
+    padding:0 38px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+    90deg,
+    #129CFF,
+    #2FD9FF);
+
+    font-weight:700;
+
+    transition:var(--transition);
+
+    box-shadow:var(--shadow);
+
+}
+
+.button:hover{
+
+    transform:translateY(-4px);
+
+}
+.section-header{
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    text-align:center;
+
+}
+
+.section-subtitle{
+
+    display:inline-block;
+
+    margin-bottom:18px;
+
+    color:var(--blue);
+
+    font-size:14px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    font-weight:700;
+
+}
+
+.section-description{
+
+    color:var(--text-gray);
+
+    font-size:18px;
+
+    line-height:1.8;
+
+}

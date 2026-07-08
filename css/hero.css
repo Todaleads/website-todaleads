@@ -1,0 +1,275 @@
+/* ==========================================
+   HERO
+========================================== */
+
+.hero{
+
+    position:relative;
+
+    overflow:hidden;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+/* ========================================== */
+
+.hero__background{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:0;
+
+}
+
+/* ========================================== */
+
+.hero__grid{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+
+    linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+
+    background-size:60px 60px;
+
+    mask-image:linear-gradient(to bottom,black,transparent);
+
+}
+
+/* ========================================== */
+
+.hero__blur{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(140px);
+
+}
+
+.hero__blur--1{
+
+    width:550px;
+    height:550px;
+
+    background:#00A8FF;
+
+    right:-200px;
+
+    top:-100px;
+
+    opacity:.22;
+
+}
+
+.hero__blur--2{
+
+    width:420px;
+    height:420px;
+
+    background:#006EFF;
+
+    left:-160px;
+
+    bottom:-120px;
+
+    opacity:.15;
+
+}
+
+/* ========================================== */
+
+.hero__container{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:80px;
+
+}
+
+/* ========================================== */
+
+.hero__subtitle{
+
+    display:inline-block;
+
+    margin-bottom:22px;
+
+    color:#88A3BF;
+
+    letter-spacing:4px;
+
+    font-size:14px;
+
+    text-transform:uppercase;
+
+}
+
+/* ========================================== */
+
+.hero__title{
+
+    font-size:72px;
+
+    font-weight:800;
+
+    line-height:1.05;
+
+    letter-spacing:-2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:35px;
+
+}
+
+/* ========================================== */
+
+.hero__logo{
+
+    width:330px;
+
+    margin-bottom:35px;
+
+}
+
+/* ========================================== */
+
+.hero__text{
+
+    max-width:520px;
+
+    color:var(--text-gray);
+
+    font-size:19px;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+}
+
+/* ========================================== */
+
+.hero__button{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Анимация блика */
+
+.hero__button::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    left:-120%;
+
+    background:
+
+    linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.45),
+
+        transparent
+
+    );
+
+    transition:.8s;
+
+}
+
+.hero__button:hover::before{
+
+    left:120%;
+
+}
+
+/* ========================================== */
+
+.hero__image{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ========================================== */
+
+.hero__image-glow{
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(0,174,255,.35),
+
+        transparent 70%
+
+    );
+
+    filter:blur(70px);
+
+}
+
+/* ========================================== */
+
+.hero__image img{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:620px;
+
+    z-index:2;
+
+    animation:heroFloat 6s ease-in-out infinite;
+
+}

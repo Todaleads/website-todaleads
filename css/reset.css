@@ -1,0 +1,71 @@
+/* Box sizing */
+
+*,
+*::before,
+*::after{
+
+    box-sizing:border-box;
+
+}
+
+/* Reset */
+
+*{
+
+    margin:0;
+    padding:0;
+
+}
+
+/* Images */
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+/* Links */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* Lists */
+
+ul{
+
+    list-style:none;
+
+}
+
+/* Buttons */
+
+button{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font:inherit;
+
+}
+
+/* Inputs */
+
+input,
+textarea{
+
+    font:inherit;
+
+    outline:none;
+
+}

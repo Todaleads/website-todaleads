@@ -1,0 +1,205 @@
+/*==========================================
+            ROCKET
+==========================================*/
+
+.rocket{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/*==========================================*/
+
+.rocket__wrapper{
+
+    display:grid;
+
+    grid-template-columns:320px 1fr 320px;
+
+    align-items:center;
+
+    gap:60px;
+
+}
+
+/*==========================================*/
+
+.rocket__column{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+}
+
+/*==========================================*/
+
+.rocket-card{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+    padding:28px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.03);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    transition:.4s;
+
+}
+
+.rocket-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(22,184,255,.45);
+
+    box-shadow:
+
+        0 20px 60px rgba(22,184,255,.18);
+
+}
+.rocket-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:inherit;
+
+    background:
+
+        radial-gradient(circle at top right,
+
+        rgba(22,184,255,.15),
+
+        transparent 70%);
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+.rocket-card:hover::before{
+
+    opacity:1;
+
+}
+
+/*==========================================*/
+
+.rocket-card__icon{
+
+    width:70px;
+
+    height:70px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:18px;
+
+    background:rgba(22,184,255,.08);
+
+    border:1px solid rgba(22,184,255,.2);
+
+    flex-shrink:0;
+
+}
+
+.rocket-card__icon img{
+
+    width:34px;
+
+}
+
+/*==========================================*/
+
+.rocket-card h3{
+
+    margin-bottom:10px;
+
+    font-size:22px;
+
+}
+
+.rocket-card p{
+
+    color:var(--text-gray);
+
+    line-height:1.7;
+
+}
+/*==========================================*/
+
+.rocket__center{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* Свечение */
+
+.rocket__glow{
+
+    position:absolute;
+
+    width:700px;
+
+    height:700px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(circle,
+
+        rgba(22,184,255,.22),
+
+        transparent 70%);
+
+    filter:blur(90px);
+
+}
+
+/*==========================================*/
+
+.rocket__image{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:500px;
+
+    z-index:2;
+
+    animation:rocketFloat 6s ease-in-out infinite;
+
+}

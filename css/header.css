@@ -1,0 +1,163 @@
+/* ==========================================
+   HEADER
+========================================== */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    transition:.35s ease;
+
+}
+
+/* Состояние при скролле */
+
+.header.scrolled{
+
+    background:rgba(5,8,13,.85);
+
+    backdrop-filter:blur(22px);
+
+    border-bottom:1px solid rgba(255,255,255,.06);
+
+}
+
+/* ========================================== */
+
+.header__container{
+
+    height:90px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+/* ========================================== */
+
+.header__logo{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.header__logo img{
+
+    height:42px;
+
+}
+
+/* ========================================== */
+
+.header__menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:42px;
+
+}
+
+.header__menu a{
+
+    position:relative;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#D7E2EE;
+
+    transition:.3s;
+
+}
+
+/* Линия под пунктом */
+
+.header__menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--blue);
+
+    transition:.35s;
+
+}
+
+.header__menu a:hover{
+
+    color:white;
+
+}
+
+.header__menu a:hover::after{
+
+    width:100%;
+
+}
+
+/* ========================================== */
+
+.header__button{
+
+    height:54px;
+
+    padding:0 32px;
+
+}
+
+/* ========================================== */
+
+.burger{
+
+    display:none;
+
+    width:45px;
+
+    height:45px;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    gap:5px;
+
+}
+
+.burger span{
+
+    width:24px;
+
+    height:2px;
+
+    background:#fff;
+
+    transition:.3s;
+
+}
+

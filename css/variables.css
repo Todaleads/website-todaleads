@@ -1,0 +1,27 @@
+:root{
+
+    --bg:#05080D;
+
+    --bg-secondary:#09121A;
+
+    --card:#0D1623;
+
+    --blue:#16B8FF;
+
+    --blue-light:#46D5FF;
+
+    --text:#FFFFFF;
+
+    --text-gray:#AEB9C8;
+
+    --border:rgba(255,255,255,.08);
+
+    --radius:18px;
+
+    --shadow:
+
+    0 0 40px rgba(22,184,255,.18);
+
+    --transition:.35s ease;
+
+}
